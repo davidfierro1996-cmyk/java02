@@ -1,0 +1,62 @@
+[
+  {
+    "codigo": "LIB-001",
+    "autor": "Gabriel García Márquez",
+    "fecha": "1967-05-30",
+    "editorial": "Sudamericana"
+  },
+  {
+    "codigo": "LIB-002",
+    "autor": "Jorge Luis Borges",
+    "fecha": "1944-01-01",
+    "editorial": "Sur"
+  },
+  {
+    "codigo": "LIB-003",
+    "autor": "Isabel Allende",
+    "fecha": "1982-01-01",
+    "editorial": "Plaza & Janés"
+  },
+  {
+    "codigo": "LIB-004",
+    "autor": "Julio Cortázar",
+    "fecha": "1963-06-28",
+    "editorial": "Sudamericana"
+  },
+  {
+    "codigo": "LIB-005",
+    "autor": "Mario Vargas Llosa",
+    "fecha": "1963-10-01",
+    "editorial": "Seix Barral"
+  },
+  {
+    "codigo": "LIB-006",
+    "autor": "Miguel de Cervantes",
+    "fecha": "1605-01-16",
+    "editorial": "Francisco de Robles"
+  },
+  {
+    "codigo": "LIB-007",
+    "autor": "George Orwell",
+    "fecha": "1949-06-08",
+    "editorial": "Secker & Warburg"
+  },
+  {
+    "codigo": "LIB-008",
+    "autor": "Ray Bradbury",
+    "fecha": "1953-10-19",
+    "editorial": "Ballantine Books"
+  },
+  {
+    "codigo": "LIB-009",
+    "autor": "Mary Shelley",
+    "fecha": "1818-01-01",
+    "editorial": "Lackington, Hughes, Harding, Mavor & Jones"
+  },
+  {
+    "codigo": "LIB-010",
+    "autor": "Ernest Hemingway",
+    "fecha": "1952-09-01",
+    "editorial": "Charles Scribner's Sons"
+  }
+]
